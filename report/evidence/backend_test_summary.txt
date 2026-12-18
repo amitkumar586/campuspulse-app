@@ -1,0 +1,8 @@
+com.glb.campulsebackend.CampulsebackendApplicationTests: tests=3 failures=0 errors=0 skipped=0
+com.glb.campulsebackend.controller.AdminFlowIntegrationTest: tests=4 failures=0 errors=0 skipped=0
+com.glb.campulsebackend.controller.AuthFlowIntegrationTest: tests=7 failures=0 errors=0 skipped=0
+com.glb.campulsebackend.controller.EventFlowIntegrationTest: tests=7 failures=0 errors=0 skipped=0
+com.glb.campulsebackend.security.LoginRateLimiterTest: tests=1 failures=0 errors=0 skipped=0
+com.glb.campulsebackend.service.impl.AuthServiceImplTest: tests=6 failures=0 errors=0 skipped=0
+com.glb.campulsebackend.service.MatchScoreCalculatorTest: tests=4 failures=0 errors=0 skipped=0
+TOTAL: tests=32 failures=0 errors=0 skipped=0  (Maven Surefire, run on a clean copy of the backend, 4 November 2026)

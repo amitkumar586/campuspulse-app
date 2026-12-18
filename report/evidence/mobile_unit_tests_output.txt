@@ -1,0 +1,9 @@
+﻿00:00 +0: loading E:/campus_pulse-main/test/network_services_api_test.dart
+00:00 +0: returns the envelope data and sends the Bearer token
+00:00 +1: refreshes once on 401, retries, and stores the rotated tokens
+00:00 +2: concurrent 401s share a single refresh (tokens rotate, so a second would fail)
+00:00 +3: a rejected refresh clears the session and notifies the app
+00:00 +4: a 401 from login (auth: false) is a plain error and does not refresh
+00:00 +5: validation errors surface the field messages
+00:00 +6: connection failures become NoInternetException
+00:00 +7: All tests passed!
